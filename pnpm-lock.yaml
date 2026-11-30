@@ -214,7 +214,7 @@ importers:
         specifier: ^17.6.2
         version: 17.6.3
       postcss:
-        specifier: ^8.5.33
+        specifier: ^8.5.34
         version: 8.5.34
       postcss-html:
         specifier: ^2.0.1
@@ -229,7 +229,7 @@ importers:
         specifier: ^18.1.0
         version: 18.1.0
       stylelint-config-recess-order:
-        specifier: ^7.10.1
+        specifier: ^7.10.2
         version: 7.10.2(stylelint-order@9.0.0(stylelint@18.1.0))(stylelint@18.1.0)
       stylelint-config-recommended-scss:
         specifier: ^18.0.0
@@ -256,7 +256,7 @@ importers:
   docs:
     devDependencies:
       postcss:
-        specifier: ^8.5.33
+        specifier: ^8.5.34
         version: 8.5.34
       unocss:
         specifier: ^66.13.0
