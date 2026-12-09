@@ -15,6 +15,6 @@
     "postcss": "^8.5.34",
     "unocss": "^66.13.1",
     "vitepress": "^1.6.4",
-    "vitepress-demo-plugin": "^1.8.0"
+    "vitepress-demo-plugin": "^1.8.1"
   }
 }
