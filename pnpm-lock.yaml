@@ -265,8 +265,8 @@ importers:
         specifier: ^1.6.4
         version: 1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3)
       vitepress-demo-plugin:
-        specifier: ^1.8.0
-        version: 1.8.0(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3))(vue@3.5.47(typescript@6.0.3))
+        specifier: ^1.8.1
+        version: 1.8.1(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3))(vue@3.5.47(typescript@6.0.3))
 
   packages/cli:
     dependencies:
@@ -4741,8 +4741,8 @@ packages:
       yaml:
         optional: true
 
-  vitepress-demo-plugin@1.8.0:
-    resolution: {integrity: sha512-HtEsYPRtKTJNbC1kE+LmA8sL+nwKFNc9lkox8XtTS97LKIbr/GaXhlA+ocANc7TWhRsDEfNiCjiVm++CwSxaGg==}
+  vitepress-demo-plugin@1.8.1:
+    resolution: {integrity: sha512-smSY6b/ZwGelacHD/fozcIhTltH+FxJ2XtFg91ttmEiDG9UoQpeWFDPEUcVBNpIc+d0eCanjJB0E4LQwI7aB7A==}
     peerDependencies:
       shiki: '*'
       vitepress: '*'
@@ -9319,7 +9319,7 @@ snapshots:
       sass: 1.108.2
       yaml: 2.9.1
 
-  vitepress-demo-plugin@1.8.0(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3))(vue@3.5.47(typescript@6.0.3)):
+  vitepress-demo-plugin@1.8.1(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3))(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       shiki: 2.5.0
       vitepress: 1.6.4(@algolia/client-search@5.65.1)(@types/node@26.6.11)(change-case@5.4.4)(lightningcss@1.33.0)(postcss@8.5.34)(sass@1.108.2)(search-insights@2.17.3)(typescript@6.0.3)
