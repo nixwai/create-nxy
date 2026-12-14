@@ -199,7 +199,7 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
       eslint:
-        specifier: ^10.16.0
+        specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
       eslint-plugin-format:
         specifier: ^2.0.1
@@ -214,7 +214,7 @@ importers:
         specifier: ^17.7.0
         version: 17.7.0
       postcss:
-        specifier: ^8.5.34
+        specifier: ^8.5.35
         version: 8.5.35
       postcss-html:
         specifier: ^2.0.1
@@ -256,7 +256,7 @@ importers:
   docs:
     devDependencies:
       postcss:
-        specifier: ^8.5.34
+        specifier: ^8.5.35
         version: 8.5.35
       unocss:
         specifier: ^66.14.0
