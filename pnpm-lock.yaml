@@ -370,7 +370,7 @@ importers:
         specifier: ^66.14.0
         version: 66.14.0(@oxc-project/types@0.162.0)(cac@7.1.1)(rolldown@1.5.0)(rollup@4.70.2)(srvx@1.0.10)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       vite:
-        specifier: ^8.4.3
+        specifier: ^8.4.4
         version: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1)
       vue-tsc:
         specifier: ^3.4.1
