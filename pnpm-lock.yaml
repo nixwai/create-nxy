@@ -373,7 +373,7 @@ importers:
         specifier: ^8.4.4
         version: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@2.2.0)(yaml@2.9.1)
       vue-tsc:
-        specifier: ^3.4.2
+        specifier: ^3.4.3
         version: 3.4.3(typescript@6.0.3)
 
   tooling:
