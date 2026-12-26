@@ -408,8 +408,8 @@ importers:
         specifier: ^0.23.11
         version: 0.23.11(jiti@2.7.0)(postcss@8.5.35)(sass@2.3.0)(tsdown@0.23.11)(yaml@2.9.1)
       unplugin-vue:
-        specifier: ^8.0.1
-        version: 8.0.1(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1)
+        specifier: ^8.1.0
+        version: 8.1.0(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1)
       vue:
         specifier: ^3.5.48
         version: 3.5.48(typescript@6.0.3)
@@ -434,8 +434,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       unplugin-vue:
-        specifier: ^8.0.1
-        version: 8.0.1(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1)
+        specifier: ^8.1.0
+        version: 8.1.0(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1)
       vue:
         specifier: ^3.5.48
         version: 3.5.48(typescript@6.0.3)
@@ -2034,9 +2034,6 @@ packages:
 
   '@vue/language-core@3.4.4':
     resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
-
-  '@vue/reactivity@3.5.47':
-    resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
 
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
@@ -4577,14 +4574,14 @@ packages:
     resolution: {integrity: sha512-xVToRh2CTmLk2HnEG7ac4rl1MJTT3RFkpS8B++/SnB0kXvuaavD+n3m/vrzyWQOdJNSZQACnbz01pnppbwV5BA==}
     engines: {node: '>=20.19.0'}
 
-  unplugin-vue@8.0.1:
-    resolution: {integrity: sha512-STAbBUUxGJPX3+nWODheE4TCA5pEsOoZoxTpvxd6Kskk/a4tS60xoBD2i5qW+BQokdhbJiU2vTA+SYr1Kxrxug==}
+  unplugin-vue@8.1.0:
+    resolution: {integrity: sha512-j8Vj6VLAGp6UyRH8+O5bmLTzj9vITu6rtnbj9bO8TP2IJvDHNT+r1YY0FcEnhm2FUUPwnNI9VbG/xiTdr5AEow==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     peerDependencies:
-      vue: ^3.2.25
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
-  unplugin@3.7.0:
-    resolution: {integrity: sha512-GrM2uq3DQo3hvLU2FjeYhooJ8BY9N6j1Fbzgx7Pta3VVJevsD3VP4dPjZkZOS0mLvN8w9zzr9OlP+31bSMyuLw==}
+  unplugin@3.8.0:
+    resolution: {integrity: sha512-41GuRch/ihay31XndI1aSC1hvZm8a2JcqlWrC+YJjwIDSbnjALsSlii0uKJ9p0SIUjrlz1yZkZMaZ3dyiId3tg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@farmfe/core': '*'
@@ -6393,10 +6390,6 @@ snapshots:
       muggle-string: 0.4.1
       path-browserify: 1.0.1
       picomatch: 4.0.7
-
-  '@vue/reactivity@3.5.47':
-    dependencies:
-      '@vue/shared': 3.5.47
 
   '@vue/reactivity@3.5.48':
     dependencies:
@@ -9180,13 +9173,13 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin-vue@8.0.1(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1):
+  unplugin-vue@8.1.0(@types/node@26.6.12)(jiti@2.7.0)(rolldown@1.5.1)(rollup@4.70.2)(sass@2.3.0)(vue@3.5.48(typescript@6.0.3))(yaml@2.9.1):
     dependencies:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
-      '@vue/reactivity': 3.5.47
+      '@vue/reactivity': 3.5.48
       obug: 3.0.0
-      unplugin: 3.7.0(rolldown@1.5.1)(rollup@4.70.2)(vite@8.4.5(@types/node@26.6.12)(jiti@2.7.0)(sass@2.3.0)(yaml@2.9.1))
+      unplugin: 3.8.0(rolldown@1.5.1)(rollup@4.70.2)(vite@8.4.5(@types/node@26.6.12)(jiti@2.7.0)(sass@2.3.0)(yaml@2.9.1))
       vite: 8.4.5(@types/node@26.6.12)(jiti@2.7.0)(sass@2.3.0)(yaml@2.9.1)
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
@@ -9211,7 +9204,7 @@ snapshots:
       - webpack
       - yaml
 
-  unplugin@3.7.0(rolldown@1.5.1)(rollup@4.70.2)(vite@8.4.5(@types/node@26.6.12)(jiti@2.7.0)(sass@2.3.0)(yaml@2.9.1)):
+  unplugin@3.8.0(rolldown@1.5.1)(rollup@4.70.2)(vite@8.4.5(@types/node@26.6.12)(jiti@2.7.0)(sass@2.3.0)(yaml@2.9.1)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.2
