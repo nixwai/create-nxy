@@ -22,12 +22,12 @@
     "dist"
   ],
   "peerDependencies": {
-    "unocss": "^66.14.0"
+    "unocss": "^66.15.0"
   },
   "dependencies": {
-    "@unocss/preset-mini": "^66.14.0"
+    "@unocss/preset-mini": "^66.15.0"
   },
   "devDependencies": {
-    "unocss": "^66.14.0"
+    "unocss": "^66.15.0"
   }
 }
